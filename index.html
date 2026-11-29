@@ -108,7 +108,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><em>As of <strong>Monday 30 November 2026</strong> at 07:12AM</em></p>
+<p><em>As of <strong>Monday 30 November 2026</strong> at 11:45AM</em></p>
 <section id="c-41" class="level4">
 <h4 class="anchored" data-anchor-id="c-41">C-41</h4>
 <div class="cell">
@@ -117,8 +117,8 @@ ul.task-list li input[type="checkbox"] {
 
     <script>
 
-      function styleCell_gv8c8drr9c9zuol7w13m(i, j, css_id) {
-          var table = document.getElementById("tinytable_gv8c8drr9c9zuol7w13m");
+      function styleCell_677da1kmjrdbefahmeis(i, j, css_id) {
+          var table = document.getElementById("tinytable_677da1kmjrdbefahmeis");
           var cell = table.rows[i]?.cells[j];  // Safe navigation to avoid errors
           if (cell) {
               console.log(`Styling cell at (${i}, ${j}) with class ${css_id}`);
@@ -128,7 +128,7 @@ ul.task-list li input[type="checkbox"] {
           }
       }
       function insertSpanRow(i, colspan, content) {
-        var table = document.getElementById('tinytable_gv8c8drr9c9zuol7w13m');
+        var table = document.getElementById('tinytable_677da1kmjrdbefahmeis');
         var newRow = table.insertRow(i);
         var newCell = newRow.insertCell(0);
         newCell.setAttribute("colspan", colspan);
@@ -136,8 +136,8 @@ ul.task-list li input[type="checkbox"] {
         // this may be unsafe, but innerText does not interpret <br>
         newCell.innerHTML = content;
       }
-      function spanCell_gv8c8drr9c9zuol7w13m(i, j, rowspan, colspan) {
-        var table = document.getElementById("tinytable_gv8c8drr9c9zuol7w13m");
+      function spanCell_677da1kmjrdbefahmeis(i, j, rowspan, colspan) {
+        var table = document.getElementById("tinytable_677da1kmjrdbefahmeis");
         const targetRow = table.rows[i];
         const targetCell = targetRow.cells[j];
         for (let r = 0; r < rowspan; r++) {
@@ -167,14 +167,14 @@ ul.task-list li input[type="checkbox"] {
       window.addEventListener('load', function () {
           var cellsToStyle = [
             // tinytable style arrays after
-          { positions: [ { i: 1, j: 0 }, { i: 1, j: 1 }, { i: 1, j: 2 },  ], css_id: 'tinytable_css_g96sjgp7wbi7m2h2zlad',}, 
-          { positions: [ { i: 0, j: 0 }, { i: 0, j: 1 }, { i: 0, j: 2 },  ], css_id: 'tinytable_css_3zclnzlltg9zimkajdt4',}, 
+          { positions: [ { i: 0, j: 0 }, { i: 0, j: 1 }, { i: 0, j: 2 },  ], css_id: 'tinytable_css_wsj4qiqpsyit3y43jc76',}, 
+          { positions: [ { i: 1, j: 0 }, { i: 1, j: 1 }, { i: 1, j: 2 },  ], css_id: 'tinytable_css_uo5xluosrkirtga1t3ry',}, 
           ];
 
           // Loop over the arrays to style the cells
           cellsToStyle.forEach(function (group) {
               group.positions.forEach(function (cell) {
-                  styleCell_gv8c8drr9c9zuol7w13m(cell.i, cell.j, group.css_id);
+                  styleCell_677da1kmjrdbefahmeis(cell.i, cell.j, group.css_id);
               });
           });
       });
@@ -182,8 +182,8 @@ ul.task-list li input[type="checkbox"] {
 
     <style>
       /* tinytable css entries after */
-      .table td.tinytable_css_g96sjgp7wbi7m2h2zlad, .table th.tinytable_css_g96sjgp7wbi7m2h2zlad { background-color: #F2F2F2; font-size: 0.9em; border-bottom: solid #d3d8dc 0.1em; width: 33.3333333333333%; }
-      .table td.tinytable_css_3zclnzlltg9zimkajdt4, .table th.tinytable_css_3zclnzlltg9zimkajdt4 { font-size: 0.9em; border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; width: 33.3333333333333%; }
+      .table td.tinytable_css_wsj4qiqpsyit3y43jc76, .table th.tinytable_css_wsj4qiqpsyit3y43jc76 { font-size: 0.9em; border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; width: 33.3333333333333%; }
+      .table td.tinytable_css_uo5xluosrkirtga1t3ry, .table th.tinytable_css_uo5xluosrkirtga1t3ry { background-color: #F2F2F2; font-size: 0.9em; border-bottom: solid #d3d8dc 0.1em; width: 33.3333333333333%; }
 
         .mytable th, .mytable td {
           padding: .25rem .25rem;
@@ -199,7 +199,7 @@ ul.task-list li input[type="checkbox"] {
       
     </style>
     <div class="container">
-      <table class="table mytable" id="tinytable_gv8c8drr9c9zuol7w13m" style="table-layout: fixed; width: 100% !important; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
+      <table class="table mytable" id="tinytable_677da1kmjrdbefahmeis" style="table-layout: fixed; width: 100% !important; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
         <thead>
         
               <tr>
@@ -232,8 +232,8 @@ ul.task-list li input[type="checkbox"] {
 
     <script>
 
-      function styleCell_lx8ypiesm33f8ktb5td9(i, j, css_id) {
-          var table = document.getElementById("tinytable_lx8ypiesm33f8ktb5td9");
+      function styleCell_sg6yhexj5geovis2cgap(i, j, css_id) {
+          var table = document.getElementById("tinytable_sg6yhexj5geovis2cgap");
           var cell = table.rows[i]?.cells[j];  // Safe navigation to avoid errors
           if (cell) {
               console.log(`Styling cell at (${i}, ${j}) with class ${css_id}`);
@@ -243,7 +243,7 @@ ul.task-list li input[type="checkbox"] {
           }
       }
       function insertSpanRow(i, colspan, content) {
-        var table = document.getElementById('tinytable_lx8ypiesm33f8ktb5td9');
+        var table = document.getElementById('tinytable_sg6yhexj5geovis2cgap');
         var newRow = table.insertRow(i);
         var newCell = newRow.insertCell(0);
         newCell.setAttribute("colspan", colspan);
@@ -251,8 +251,8 @@ ul.task-list li input[type="checkbox"] {
         // this may be unsafe, but innerText does not interpret <br>
         newCell.innerHTML = content;
       }
-      function spanCell_lx8ypiesm33f8ktb5td9(i, j, rowspan, colspan) {
-        var table = document.getElementById("tinytable_lx8ypiesm33f8ktb5td9");
+      function spanCell_sg6yhexj5geovis2cgap(i, j, rowspan, colspan) {
+        var table = document.getElementById("tinytable_sg6yhexj5geovis2cgap");
         const targetRow = table.rows[i];
         const targetCell = targetRow.cells[j];
         for (let r = 0; r < rowspan; r++) {
@@ -282,14 +282,14 @@ ul.task-list li input[type="checkbox"] {
       window.addEventListener('load', function () {
           var cellsToStyle = [
             // tinytable style arrays after
-          { positions: [ { i: 1, j: 0 }, { i: 1, j: 1 }, { i: 1, j: 2 },  ], css_id: 'tinytable_css_jyrtuq5by2z8j2sar2ml',}, 
-          { positions: [ { i: 0, j: 0 }, { i: 0, j: 1 }, { i: 0, j: 2 },  ], css_id: 'tinytable_css_b2p38kj0hiot9990zdb9',}, 
+          { positions: [ { i: 1, j: 0 }, { i: 1, j: 1 }, { i: 1, j: 2 },  ], css_id: 'tinytable_css_p1oohyc0rdo4v9omnr6h',}, 
+          { positions: [ { i: 0, j: 0 }, { i: 0, j: 1 }, { i: 0, j: 2 },  ], css_id: 'tinytable_css_gupz2k82v8tw0wrj2own',}, 
           ];
 
           // Loop over the arrays to style the cells
           cellsToStyle.forEach(function (group) {
               group.positions.forEach(function (cell) {
-                  styleCell_lx8ypiesm33f8ktb5td9(cell.i, cell.j, group.css_id);
+                  styleCell_sg6yhexj5geovis2cgap(cell.i, cell.j, group.css_id);
               });
           });
       });
@@ -297,8 +297,8 @@ ul.task-list li input[type="checkbox"] {
 
     <style>
       /* tinytable css entries after */
-      .table td.tinytable_css_jyrtuq5by2z8j2sar2ml, .table th.tinytable_css_jyrtuq5by2z8j2sar2ml { background-color: #F2F2F2; font-size: 0.9em; border-bottom: solid #d3d8dc 0.1em; width: 33.3333333333333%; }
-      .table td.tinytable_css_b2p38kj0hiot9990zdb9, .table th.tinytable_css_b2p38kj0hiot9990zdb9 { font-size: 0.9em; border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; width: 33.3333333333333%; }
+      .table td.tinytable_css_p1oohyc0rdo4v9omnr6h, .table th.tinytable_css_p1oohyc0rdo4v9omnr6h { background-color: #F2F2F2; font-size: 0.9em; border-bottom: solid #d3d8dc 0.1em; width: 33.3333333333333%; }
+      .table td.tinytable_css_gupz2k82v8tw0wrj2own, .table th.tinytable_css_gupz2k82v8tw0wrj2own { font-size: 0.9em; border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; width: 33.3333333333333%; }
 
         .mytable th, .mytable td {
           padding: .25rem .25rem;
@@ -314,7 +314,7 @@ ul.task-list li input[type="checkbox"] {
       
     </style>
     <div class="container">
-      <table class="table mytable" id="tinytable_lx8ypiesm33f8ktb5td9" style="table-layout: fixed; width: 100% !important; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
+      <table class="table mytable" id="tinytable_sg6yhexj5geovis2cgap" style="table-layout: fixed; width: 100% !important; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
         <thead>
         
               <tr>
@@ -347,8 +347,8 @@ ul.task-list li input[type="checkbox"] {
 
     <script>
 
-      function styleCell_9pm78yfli0go7noqpkt4(i, j, css_id) {
-          var table = document.getElementById("tinytable_9pm78yfli0go7noqpkt4");
+      function styleCell_68yofx8frvdrefrb44oc(i, j, css_id) {
+          var table = document.getElementById("tinytable_68yofx8frvdrefrb44oc");
           var cell = table.rows[i]?.cells[j];  // Safe navigation to avoid errors
           if (cell) {
               console.log(`Styling cell at (${i}, ${j}) with class ${css_id}`);
@@ -358,7 +358,7 @@ ul.task-list li input[type="checkbox"] {
           }
       }
       function insertSpanRow(i, colspan, content) {
-        var table = document.getElementById('tinytable_9pm78yfli0go7noqpkt4');
+        var table = document.getElementById('tinytable_68yofx8frvdrefrb44oc');
         var newRow = table.insertRow(i);
         var newCell = newRow.insertCell(0);
         newCell.setAttribute("colspan", colspan);
@@ -366,8 +366,8 @@ ul.task-list li input[type="checkbox"] {
         // this may be unsafe, but innerText does not interpret <br>
         newCell.innerHTML = content;
       }
-      function spanCell_9pm78yfli0go7noqpkt4(i, j, rowspan, colspan) {
-        var table = document.getElementById("tinytable_9pm78yfli0go7noqpkt4");
+      function spanCell_68yofx8frvdrefrb44oc(i, j, rowspan, colspan) {
+        var table = document.getElementById("tinytable_68yofx8frvdrefrb44oc");
         const targetRow = table.rows[i];
         const targetCell = targetRow.cells[j];
         for (let r = 0; r < rowspan; r++) {
@@ -397,14 +397,14 @@ ul.task-list li input[type="checkbox"] {
       window.addEventListener('load', function () {
           var cellsToStyle = [
             // tinytable style arrays after
-          { positions: [ { i: 1, j: 0 }, { i: 1, j: 1 }, { i: 1, j: 2 },  ], css_id: 'tinytable_css_uuaw72zflreeo0irvonx',}, 
-          { positions: [ { i: 0, j: 0 }, { i: 0, j: 1 }, { i: 0, j: 2 },  ], css_id: 'tinytable_css_4t3vxk1ki70aach8hflu',}, 
+          { positions: [ { i: 0, j: 0 }, { i: 0, j: 1 }, { i: 0, j: 2 },  ], css_id: 'tinytable_css_fk41maycssf642fvik0h',}, 
+          { positions: [ { i: 1, j: 0 }, { i: 1, j: 1 }, { i: 1, j: 2 },  ], css_id: 'tinytable_css_ddmesl6hm3iohsyl0686',}, 
           ];
 
           // Loop over the arrays to style the cells
           cellsToStyle.forEach(function (group) {
               group.positions.forEach(function (cell) {
-                  styleCell_9pm78yfli0go7noqpkt4(cell.i, cell.j, group.css_id);
+                  styleCell_68yofx8frvdrefrb44oc(cell.i, cell.j, group.css_id);
               });
           });
       });
@@ -412,8 +412,8 @@ ul.task-list li input[type="checkbox"] {
 
     <style>
       /* tinytable css entries after */
-      .table td.tinytable_css_uuaw72zflreeo0irvonx, .table th.tinytable_css_uuaw72zflreeo0irvonx { background-color: #F2F2F2; font-size: 0.9em; border-bottom: solid #d3d8dc 0.1em; width: 33.3333333333333%; }
-      .table td.tinytable_css_4t3vxk1ki70aach8hflu, .table th.tinytable_css_4t3vxk1ki70aach8hflu { font-size: 0.9em; border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; width: 33.3333333333333%; }
+      .table td.tinytable_css_fk41maycssf642fvik0h, .table th.tinytable_css_fk41maycssf642fvik0h { font-size: 0.9em; border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; width: 33.3333333333333%; }
+      .table td.tinytable_css_ddmesl6hm3iohsyl0686, .table th.tinytable_css_ddmesl6hm3iohsyl0686 { background-color: #F2F2F2; font-size: 0.9em; border-bottom: solid #d3d8dc 0.1em; width: 33.3333333333333%; }
 
         .mytable th, .mytable td {
           padding: .25rem .25rem;
@@ -429,7 +429,7 @@ ul.task-list li input[type="checkbox"] {
       
     </style>
     <div class="container">
-      <table class="table mytable" id="tinytable_9pm78yfli0go7noqpkt4" style="table-layout: fixed; width: 100% !important; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
+      <table class="table mytable" id="tinytable_68yofx8frvdrefrb44oc" style="table-layout: fixed; width: 100% !important; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
         <thead>
         
               <tr>
@@ -462,8 +462,8 @@ ul.task-list li input[type="checkbox"] {
 
     <script>
 
-      function styleCell_fevo66xzcgs63fz1k5wx(i, j, css_id) {
-          var table = document.getElementById("tinytable_fevo66xzcgs63fz1k5wx");
+      function styleCell_umsuwt805bud3v0up8rv(i, j, css_id) {
+          var table = document.getElementById("tinytable_umsuwt805bud3v0up8rv");
           var cell = table.rows[i]?.cells[j];  // Safe navigation to avoid errors
           if (cell) {
               console.log(`Styling cell at (${i}, ${j}) with class ${css_id}`);
@@ -473,7 +473,7 @@ ul.task-list li input[type="checkbox"] {
           }
       }
       function insertSpanRow(i, colspan, content) {
-        var table = document.getElementById('tinytable_fevo66xzcgs63fz1k5wx');
+        var table = document.getElementById('tinytable_umsuwt805bud3v0up8rv');
         var newRow = table.insertRow(i);
         var newCell = newRow.insertCell(0);
         newCell.setAttribute("colspan", colspan);
@@ -481,8 +481,8 @@ ul.task-list li input[type="checkbox"] {
         // this may be unsafe, but innerText does not interpret <br>
         newCell.innerHTML = content;
       }
-      function spanCell_fevo66xzcgs63fz1k5wx(i, j, rowspan, colspan) {
-        var table = document.getElementById("tinytable_fevo66xzcgs63fz1k5wx");
+      function spanCell_umsuwt805bud3v0up8rv(i, j, rowspan, colspan) {
+        var table = document.getElementById("tinytable_umsuwt805bud3v0up8rv");
         const targetRow = table.rows[i];
         const targetCell = targetRow.cells[j];
         for (let r = 0; r < rowspan; r++) {
@@ -512,14 +512,14 @@ ul.task-list li input[type="checkbox"] {
       window.addEventListener('load', function () {
           var cellsToStyle = [
             // tinytable style arrays after
-          { positions: [ { i: 0, j: 0 }, { i: 0, j: 1 }, { i: 0, j: 2 },  ], css_id: 'tinytable_css_lx54c6kri8ql9el4iuh5',}, 
-          { positions: [ { i: 1, j: 0 }, { i: 1, j: 1 }, { i: 1, j: 2 },  ], css_id: 'tinytable_css_28opefmiwyg7s2jj6tim',}, 
+          { positions: [ { i: 1, j: 0 }, { i: 1, j: 1 }, { i: 1, j: 2 },  ], css_id: 'tinytable_css_icnyps2ssmuxey24tebn',}, 
+          { positions: [ { i: 0, j: 0 }, { i: 0, j: 1 }, { i: 0, j: 2 },  ], css_id: 'tinytable_css_8c74ooaaw2lfenwm383p',}, 
           ];
 
           // Loop over the arrays to style the cells
           cellsToStyle.forEach(function (group) {
               group.positions.forEach(function (cell) {
-                  styleCell_fevo66xzcgs63fz1k5wx(cell.i, cell.j, group.css_id);
+                  styleCell_umsuwt805bud3v0up8rv(cell.i, cell.j, group.css_id);
               });
           });
       });
@@ -527,8 +527,8 @@ ul.task-list li input[type="checkbox"] {
 
     <style>
       /* tinytable css entries after */
-      .table td.tinytable_css_lx54c6kri8ql9el4iuh5, .table th.tinytable_css_lx54c6kri8ql9el4iuh5 { font-size: 0.9em; border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; width: 33.3333333333333%; }
-      .table td.tinytable_css_28opefmiwyg7s2jj6tim, .table th.tinytable_css_28opefmiwyg7s2jj6tim { background-color: #F2F2F2; font-size: 0.9em; border-bottom: solid #d3d8dc 0.1em; width: 33.3333333333333%; }
+      .table td.tinytable_css_icnyps2ssmuxey24tebn, .table th.tinytable_css_icnyps2ssmuxey24tebn { background-color: #F2F2F2; font-size: 0.9em; border-bottom: solid #d3d8dc 0.1em; width: 33.3333333333333%; }
+      .table td.tinytable_css_8c74ooaaw2lfenwm383p, .table th.tinytable_css_8c74ooaaw2lfenwm383p { font-size: 0.9em; border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; width: 33.3333333333333%; }
 
         .mytable th, .mytable td {
           padding: .25rem .25rem;
@@ -544,7 +544,7 @@ ul.task-list li input[type="checkbox"] {
       
     </style>
     <div class="container">
-      <table class="table mytable" id="tinytable_fevo66xzcgs63fz1k5wx" style="table-layout: fixed; width: 100% !important; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
+      <table class="table mytable" id="tinytable_umsuwt805bud3v0up8rv" style="table-layout: fixed; width: 100% !important; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
         <thead>
         
               <tr>
@@ -577,8 +577,8 @@ ul.task-list li input[type="checkbox"] {
 
     <script>
 
-      function styleCell_okqljdloywgsvbo2gwca(i, j, css_id) {
-          var table = document.getElementById("tinytable_okqljdloywgsvbo2gwca");
+      function styleCell_86qbbgeqce4iv7j4pipc(i, j, css_id) {
+          var table = document.getElementById("tinytable_86qbbgeqce4iv7j4pipc");
           var cell = table.rows[i]?.cells[j];  // Safe navigation to avoid errors
           if (cell) {
               console.log(`Styling cell at (${i}, ${j}) with class ${css_id}`);
@@ -588,7 +588,7 @@ ul.task-list li input[type="checkbox"] {
           }
       }
       function insertSpanRow(i, colspan, content) {
-        var table = document.getElementById('tinytable_okqljdloywgsvbo2gwca');
+        var table = document.getElementById('tinytable_86qbbgeqce4iv7j4pipc');
         var newRow = table.insertRow(i);
         var newCell = newRow.insertCell(0);
         newCell.setAttribute("colspan", colspan);
@@ -596,8 +596,8 @@ ul.task-list li input[type="checkbox"] {
         // this may be unsafe, but innerText does not interpret <br>
         newCell.innerHTML = content;
       }
-      function spanCell_okqljdloywgsvbo2gwca(i, j, rowspan, colspan) {
-        var table = document.getElementById("tinytable_okqljdloywgsvbo2gwca");
+      function spanCell_86qbbgeqce4iv7j4pipc(i, j, rowspan, colspan) {
+        var table = document.getElementById("tinytable_86qbbgeqce4iv7j4pipc");
         const targetRow = table.rows[i];
         const targetCell = targetRow.cells[j];
         for (let r = 0; r < rowspan; r++) {
@@ -627,14 +627,14 @@ ul.task-list li input[type="checkbox"] {
       window.addEventListener('load', function () {
           var cellsToStyle = [
             // tinytable style arrays after
-          { positions: [ { i: 1, j: 0 }, { i: 1, j: 1 }, { i: 1, j: 2 },  ], css_id: 'tinytable_css_wjobdn60958dw9pxbtrh',}, 
-          { positions: [ { i: 0, j: 0 }, { i: 0, j: 1 }, { i: 0, j: 2 },  ], css_id: 'tinytable_css_83y3dttrdmwh4wxa7il8',}, 
+          { positions: [ { i: 1, j: 0 }, { i: 1, j: 1 }, { i: 1, j: 2 },  ], css_id: 'tinytable_css_lqabladsnc2ex5e2peuy',}, 
+          { positions: [ { i: 0, j: 0 }, { i: 0, j: 1 }, { i: 0, j: 2 },  ], css_id: 'tinytable_css_b5u60a7yf1aywnqkx0q0',}, 
           ];
 
           // Loop over the arrays to style the cells
           cellsToStyle.forEach(function (group) {
               group.positions.forEach(function (cell) {
-                  styleCell_okqljdloywgsvbo2gwca(cell.i, cell.j, group.css_id);
+                  styleCell_86qbbgeqce4iv7j4pipc(cell.i, cell.j, group.css_id);
               });
           });
       });
@@ -642,8 +642,8 @@ ul.task-list li input[type="checkbox"] {
 
     <style>
       /* tinytable css entries after */
-      .table td.tinytable_css_wjobdn60958dw9pxbtrh, .table th.tinytable_css_wjobdn60958dw9pxbtrh { background-color: #F2F2F2; font-size: 0.9em; border-bottom: solid #d3d8dc 0.1em; width: 33.3333333333333%; }
-      .table td.tinytable_css_83y3dttrdmwh4wxa7il8, .table th.tinytable_css_83y3dttrdmwh4wxa7il8 { font-size: 0.9em; border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; width: 33.3333333333333%; }
+      .table td.tinytable_css_lqabladsnc2ex5e2peuy, .table th.tinytable_css_lqabladsnc2ex5e2peuy { background-color: #F2F2F2; font-size: 0.9em; border-bottom: solid #d3d8dc 0.1em; width: 33.3333333333333%; }
+      .table td.tinytable_css_b5u60a7yf1aywnqkx0q0, .table th.tinytable_css_b5u60a7yf1aywnqkx0q0 { font-size: 0.9em; border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; width: 33.3333333333333%; }
 
         .mytable th, .mytable td {
           padding: .25rem .25rem;
@@ -659,7 +659,7 @@ ul.task-list li input[type="checkbox"] {
       
     </style>
     <div class="container">
-      <table class="table mytable" id="tinytable_okqljdloywgsvbo2gwca" style="table-layout: fixed; width: 100% !important; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
+      <table class="table mytable" id="tinytable_86qbbgeqce4iv7j4pipc" style="table-layout: fixed; width: 100% !important; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
         <thead>
         
               <tr>
@@ -692,8 +692,8 @@ ul.task-list li input[type="checkbox"] {
 
     <script>
 
-      function styleCell_8ho459hpxtnwzoqwe8oo(i, j, css_id) {
-          var table = document.getElementById("tinytable_8ho459hpxtnwzoqwe8oo");
+      function styleCell_hyf658190g286y734bf7(i, j, css_id) {
+          var table = document.getElementById("tinytable_hyf658190g286y734bf7");
           var cell = table.rows[i]?.cells[j];  // Safe navigation to avoid errors
           if (cell) {
               console.log(`Styling cell at (${i}, ${j}) with class ${css_id}`);
@@ -703,7 +703,7 @@ ul.task-list li input[type="checkbox"] {
           }
       }
       function insertSpanRow(i, colspan, content) {
-        var table = document.getElementById('tinytable_8ho459hpxtnwzoqwe8oo');
+        var table = document.getElementById('tinytable_hyf658190g286y734bf7');
         var newRow = table.insertRow(i);
         var newCell = newRow.insertCell(0);
         newCell.setAttribute("colspan", colspan);
@@ -711,8 +711,8 @@ ul.task-list li input[type="checkbox"] {
         // this may be unsafe, but innerText does not interpret <br>
         newCell.innerHTML = content;
       }
-      function spanCell_8ho459hpxtnwzoqwe8oo(i, j, rowspan, colspan) {
-        var table = document.getElementById("tinytable_8ho459hpxtnwzoqwe8oo");
+      function spanCell_hyf658190g286y734bf7(i, j, rowspan, colspan) {
+        var table = document.getElementById("tinytable_hyf658190g286y734bf7");
         const targetRow = table.rows[i];
         const targetCell = targetRow.cells[j];
         for (let r = 0; r < rowspan; r++) {
@@ -742,14 +742,14 @@ ul.task-list li input[type="checkbox"] {
       window.addEventListener('load', function () {
           var cellsToStyle = [
             // tinytable style arrays after
-          { positions: [ { i: 0, j: 0 }, { i: 0, j: 1 }, { i: 0, j: 2 },  ], css_id: 'tinytable_css_k8kqlfb8yd3srvifyvig',}, 
-          { positions: [ { i: 1, j: 0 }, { i: 1, j: 1 }, { i: 1, j: 2 },  ], css_id: 'tinytable_css_27q26mw7q3wvcg7kpp3p',}, 
+          { positions: [ { i: 0, j: 0 }, { i: 0, j: 1 }, { i: 0, j: 2 },  ], css_id: 'tinytable_css_pbxn4qygtnol2f111tnq',}, 
+          { positions: [ { i: 1, j: 0 }, { i: 1, j: 1 }, { i: 1, j: 2 },  ], css_id: 'tinytable_css_jzm3bh039d2r1hac21ir',}, 
           ];
 
           // Loop over the arrays to style the cells
           cellsToStyle.forEach(function (group) {
               group.positions.forEach(function (cell) {
-                  styleCell_8ho459hpxtnwzoqwe8oo(cell.i, cell.j, group.css_id);
+                  styleCell_hyf658190g286y734bf7(cell.i, cell.j, group.css_id);
               });
           });
       });
@@ -757,8 +757,8 @@ ul.task-list li input[type="checkbox"] {
 
     <style>
       /* tinytable css entries after */
-      .table td.tinytable_css_k8kqlfb8yd3srvifyvig, .table th.tinytable_css_k8kqlfb8yd3srvifyvig { font-size: 0.9em; border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; width: 33.3333333333333%; }
-      .table td.tinytable_css_27q26mw7q3wvcg7kpp3p, .table th.tinytable_css_27q26mw7q3wvcg7kpp3p { background-color: #F2F2F2; font-size: 0.9em; border-bottom: solid #d3d8dc 0.1em; width: 33.3333333333333%; }
+      .table td.tinytable_css_pbxn4qygtnol2f111tnq, .table th.tinytable_css_pbxn4qygtnol2f111tnq { font-size: 0.9em; border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; width: 33.3333333333333%; }
+      .table td.tinytable_css_jzm3bh039d2r1hac21ir, .table th.tinytable_css_jzm3bh039d2r1hac21ir { background-color: #F2F2F2; font-size: 0.9em; border-bottom: solid #d3d8dc 0.1em; width: 33.3333333333333%; }
 
         .mytable th, .mytable td {
           padding: .25rem .25rem;
@@ -774,7 +774,7 @@ ul.task-list li input[type="checkbox"] {
       
     </style>
     <div class="container">
-      <table class="table mytable" id="tinytable_8ho459hpxtnwzoqwe8oo" style="table-layout: fixed; width: 100% !important; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
+      <table class="table mytable" id="tinytable_hyf658190g286y734bf7" style="table-layout: fixed; width: 100% !important; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
         <thead>
         
               <tr>
